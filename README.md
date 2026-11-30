@@ -13,7 +13,7 @@ A desktop assistant for playing tabletop games alone. It acts as the game master
 ## How it is built
 
 - **Models hold the logic, views hold the pixels, TOML holds the rules.** Game models make no DearPyGui calls; panels contain no game rules; numbers and tables live in TOML files.
-- **Data driven.** About 270 TOML files cover genre tables (fantasy, sci-fi military, cyberpunk, WWI, WWII, Vietnam, weird war and more) and wargame data.
+- **Data driven.** About 260 TOML files cover genre tables (fantasy, sci-fi military, cyberpunk, WWI, WWII, Vietnam, weird war and more) and wargame data.
 - **GM brain** (`oracle/gm/`): intent classification, context, NPC memory, pacing and a personality layer that decide how to answer each line of input.
 - **Wargame AI** (`oracle/wargame/ai/`): tactical threat scoring, an opponent that plays through the rules engine, and a narrator that turns dice results into battle text.
 - About 42,700 lines of Python in 82 files.
@@ -33,7 +33,7 @@ On Windows, `Oracle.bat` opens the same mode picker. Tests: `pytest tests/` (69 
 
 ## Rules content
 
-Mechanics are implemented as original code. Rules text and stat tables from commercial games are not included in this repository. The app can load licensed rules packs that you supply locally: some wargame systems and the domain campaign read their data from TOML files under `oracle/data/`, which you fill in from books you own. One Page Rules content is used under its free licence.
+Licensed army lists and setting data (Games Workshop, Birthright, Trench Crusade) are not included in this repository. You can supply them locally as TOML files under `oracle/data/`, filled in from books you own; the app runs without them. The rules engines include simplified mechanics charts used for play. The One Page Rules Age of Fantasy and Grimdark Future packs are included under their free licence.
 
 ## Status
 
