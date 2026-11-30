@@ -48,3 +48,11 @@ oracle_saves/
 .dolt/
 *.db
 .beads-credential-key
+
+# Local-only content (licensed rules data, tracker, council notes); kept on disk, not published
+oracle/data/wargames/old_world/
+oracle/data/wargames/oldhammer_2e/
+oracle/data/birthright/
+.beads/
+production/war_room/
+create_shortcut.vbs

@@ -22,7 +22,7 @@ Grimdark Future, …).
 - The GM "brain" connects input → models → response. Panels talk to models through the brain.
 - System-specific numbers/tables → TOML, never hard-coded into shared logic.
 
-## How we work here (the owner is a beginner programmer building via AI)
+## How we work here (the owner builds with AI agents and reviews their work)
 1. **Plan before code.** For anything beyond a one-file tweak, the `oracle-architect` writes a
    short plan first. No big surprise rewrites.
 2. **Smallest change that works.** No new dependency, abstraction, or config layer without a
@@ -36,7 +36,7 @@ Grimdark Future, …).
 - Every DearPyGui item gets an explicit unique `tag=`. Check `does_item_exist` before recreating.
 - Callbacks pass state via `user_data`, never closures over loop variables.
 - Never block the UI thread — long work (brain, parsing, network) runs in a worker thread.
-- Type hints on function signatures; small functions; clear names a beginner can re-read later.
+- Type hints on function signatures; small functions; clear names that are easy to re-read later.
 - Random/dice functions take an injectable RNG or seed so they're testable.
 - Tests use `pytest` and live in `tests/`.
 

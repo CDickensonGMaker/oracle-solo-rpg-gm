@@ -1,4 +1,4 @@
 @echo off
-cd /d C:\Users\caleb\oracle
+cd /d "%~dp0"
 python -m oracle.gui.wargame_app
 pause

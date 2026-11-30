@@ -62,7 +62,7 @@ Three things keep the program from running away from you:
 - **Tighter or looser tools:** each agent's `tools:` line controls what it can do. The reviewer
   is intentionally read-only. Edit these in `/agents` or directly in the file (restart after).
 - **Add a 6th agent** only if you feel a real gap. More agents = more to manage; five is a
-  deliberate, beginner-friendly size.
+  deliberate, manageable size.
 
 Start small: open Claude Code in the project, run `/agents` to confirm the team loaded, then ask
 the architect to plan the next thing you want to build.

@@ -2,7 +2,7 @@
 
 **Date:** 2026-05-30
 **Project:** Oracle Solo RPG Assistant
-**Location:** `C:\Users\caleb\oracle\oracle\data\`
+**Location:** `oracle/data/`
 
 ---
 
